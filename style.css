@@ -1,0 +1,9 @@
+body{font-family:Arial,sans-serif;background:#f4f7fb;margin:0;color:#222}
+header{background:#1e293b;color:#fff;padding:14px 24px;display:flex;justify-content:space-between}
+header a{color:#fff;margin-left:16px}
+main{max-width:900px;margin:24px auto;padding:0 16px;overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:#fff;margin-bottom:24px}
+th,td{padding:10px;border-bottom:1px solid #e5e7eb;text-align:left}
+input,select,button{padding:8px;border:1px solid #cbd5e1;border-radius:5px}
+button{background:#2563eb;color:#fff;cursor:pointer}
+.msg{background:#e0f2fe;padding:10px;border-radius:5px}
